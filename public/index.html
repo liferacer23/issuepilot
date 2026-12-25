@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IssuePilot · AI ticket routing</title>
+<meta name="description" content="Route support tickets by comparing them with examples your team labels.">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<header><a href="/" class="brand"><i></i>IssuePilot</a><a href="https://liferacer.dev/">Binyam Getachew ↗</a></header>
+<main>
+<section class="intro"><h1>Route the inbox.</h1><p>Teach the model your team's categories with a few examples. Review each suggestion before assigning it.</p></section>
+<div class="workspace">
+<form>
+<label for="examples">Routing examples <small>Team | Example</small></label>
+<textarea id="examples" rows="7" required></textarea>
+<label for="tickets">New tickets <small>One per line</small></label>
+<textarea id="tickets" rows="5" required></textarea>
+<div class="actions"><button type="submit">Suggest routes ↗</button><button type="reset">Restore sample</button>
+<label class="upload">Import .txt<input type="file" id="file" accept=".txt,text/plain"></label></div>
+</form>
+<section class="results"><h2>Suggested assignments</h2><p role="status"></p><div id="result"></div><button id="export" hidden>Export results</button></section>
+</div>
+<footer>The first run downloads MiniLM from Hugging Face. Tickets stay in your browser. The model compares meaning, and uncertain matches go to review. No tickets are sent to a help desk.</footer>
+</main><script type="module" src="src/main.js"></script></body></html>
