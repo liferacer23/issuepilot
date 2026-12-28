@@ -2,6 +2,17 @@
 
 Suggest support teams for incoming tickets using labeled examples. Review the closest example, override the suggested team and export assignments for a human to check.
 
+## Run with Docker
+
+From the repository root, run
+
+```sh
+docker build -t issuepilot .
+docker run --rm -p 127.0.0.1:3212:80 issuepilot
+```
+
+Open [http://127.0.0.1:3212](http://127.0.0.1:3212). The build verifies the browser runtime packages before Nginx serves the site. The browser downloads the model on first use.
+
 ## Run locally
 
 Use Node.js 22 or later and npm. Run `npm ci`, then `npm run build`. Serve the output with `python3 -m http.server 8000 --directory dist` and open http://localhost:8000. The sample data is ready to try. Import a plain text file with one ticket per line or paste text directly. Export results as JSON.
