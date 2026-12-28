@@ -2,6 +2,8 @@
 
 Suggest support teams for incoming tickets using labeled examples. Review the closest example, override the suggested team and export assignments for a human to check.
 
+[Live demo](https://issuepilot-iota.vercel.app)
+
 ## Run with Docker
 
 From the repository root, run
